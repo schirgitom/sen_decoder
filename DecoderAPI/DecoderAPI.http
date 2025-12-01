@@ -1,0 +1,6 @@
+@DecoderAPI_HostAddress = http://localhost:5266
+
+GET {{DecoderAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

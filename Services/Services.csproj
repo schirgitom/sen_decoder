@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\CentralClient\CentralClient.csproj" />
+      <ProjectReference Include="..\Decoder\Decoder.csproj" />
+      <ProjectReference Include="..\MessageBroker\MessageBroker.csproj" />
+      <ProjectReference Include="..\MQTTClient\MQTTClient.csproj" />
+      <ProjectReference Include="..\Utils\Utils.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Polly" Version="8.6.1" />
+    </ItemGroup>
+
+</Project>
